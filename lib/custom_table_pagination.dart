@@ -263,7 +263,7 @@ class _CustomTablePaginationScrollbarState<T>
                                       ),
                                       SizedBox(width: 8),
 
-                                      ///======================= Short Icon =========
+                                      ///========================= Short Icon =========
                                       if (index !=
                                           widget.titleHeader.length - 1)
                                       ///===== skip "Action"
@@ -297,7 +297,7 @@ class _CustomTablePaginationScrollbarState<T>
                   ),
                   const Divider(height: 1),
 
-                  ///====================  Table Body
+                  ///======================  Table Body
                   Expanded(
                     child: Scrollbar(
                       controller: widget.verticalController,
